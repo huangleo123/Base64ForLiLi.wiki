@@ -1,5 +1,5 @@
 Welcome to the Base64Forlily wiki!
-//ASE 密码加密 
+//AES 密码加密  需要密码才能解密
 ///////此段以上不是密文/////
 
 U2FsdGVkX19lieKAQKXgr+8pWhOK271yMm47PNJHtDP6S+Oq44sqYOuXbbDGdbzg
